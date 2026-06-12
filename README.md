@@ -1,8 +1,8 @@
 # My Project Links
 
-<a href="https://zag5a6167.github.io/">
+<!-- <a href="https://zag5a6167.github.io/">
   <img src="https://img.shields.io/badge/ดูโปรเจกต์_GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Project">
-</a>
+</a> -->
 
 ### 🔗 Social Media
 | YouTube Animations | Facebook Game |
