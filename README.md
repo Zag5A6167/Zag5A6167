@@ -15,7 +15,7 @@ I'm a passionate developer and Computer Engineering student . I specialize in cr
 
 🚀 Currently Developing: Solo projects with Godot, focusing on gameplay mechanics and and modern ASP.NET Core
 
-Tech Stack: Godot 4, C#, .NET (ASP.NET Core), Entity Framework Core, SQL.
+Tech Stack: Godot 4, C#, .NET (learning), Entity Framework Core, SQL.
 
 
 
