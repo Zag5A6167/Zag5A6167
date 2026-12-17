@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Zag</h1>
 <p align="center">
   <i>Just someone obsessed with electronics — not even sure what to call myself yet.</i><br/>
-  Industrial Electronics roots × Computer Engineering mindset
+  Industrial Electronics roots × Computer Engineering 
 </p>
 
 ---
