@@ -10,6 +10,6 @@
 - **📐 Electronics Design & Circuit Analysis (Main Focus):** Designing circuits and PCBs, analyzing schematics, reverse-engineering boards, and building custom hardware.
 - **🔧 Hardware & Diagnostics:** Deep-dive troubleshooting, circuit tracing, and component-level repair.
 - **🔌 Embedded Systems:** Microcontrollers, C/C++, firmware debugging, and serial protocols (UART, I2C, SPI).
-- **🌐 System Integration (SI):** Integrating networking, CCTV, fiber optics, solar, and IT infrastructure into working systems.
+- **🌐 System Integration (SI):** Integrating networking, CCTV, , solar, and IT infrastructure into working systems.
 
 ---
